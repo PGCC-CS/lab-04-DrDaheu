@@ -23,7 +23,7 @@ public class Lab_02 {
                 continue;
             }
         }
-
+        System.out.println("Please, tell me your name");
         System.out.println("The new color stack is" + colors);
 
 
