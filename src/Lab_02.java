@@ -8,24 +8,19 @@ public class Lab_02 {
         Stack<String> colors = new Stack<>();
         Scanner keyboard = new Scanner(System.in);
 
-        for(int i = 0; i<=12; i++){
+        for(int i = 0; i<12; i++){
             System.out.println("What color peez did you remove");
-            String pezcolor = keyboard.nextLine();
-            colors.push(pezcolor);
+            String pezColor = keyboard.nextLine().toLowerCase();
+            colors.push(pezColor);
         }
 
         System.out.println("The colors you inputed were " + colors);
 
-        for(int i = 0; i == colors.size(); i++){
-            if(colors.contains("Yellow") || colors.contains("yellow")){
-                colors.pop(i);
-            }else{
-                continue;
-            }
-        }
+        //Lambda Expression
+        colors.removeIf(color -> color.equalsIgnoreCase("yellow"));
 
         System.out.println("The new color stack is" + colors);
 
-
+        keyboard.close();
     }
 }
